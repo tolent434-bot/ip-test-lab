@@ -150,3 +150,118 @@
 </body>
 </html>
 
+    <style>
+        body {
+            background-color: #0A0A0A;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 25px;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 700px;
+            margin: auto;
+            background-color: #151515;
+            padding: 25px;
+            border-radius: 15px;
+        }
+
+        h1, h2 {
+            color: #D4AF37;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .card {
+            background-color: #202020;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #D4AF37;
+        }
+
+        button {
+            background-color: #D4AF37;
+            color: black;
+            padding: 12px 18px;
+            border: none;
+            border-radius: 8px;
+            font-weight: bold;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        #resultat {
+            color: #D4AF37;
+            overflow-wrap: anywhere;
+        }
+
+        footer {
+            text-align: center;
+            color: #888;
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>LABORATOIRE DE CYBERSÉCURITÉ</h1>
+
+        <h2>Bienvenue dans mon laboratoire</h2>
+
+        <p>
+            Apprendre la cybersécurité,
+            protéger les réseaux et sécuriser
+            les systèmes informatiques.
+        </p>
+
+        <div class="card">
+            <h2>Test JavaScript</h2>
+
+            <p>Cliquez sur le bouton pour découvrir JavaScript.</p>
+
+            <button onclick="afficherMessage()">
+                Tester JavaScript
+            </button>
+
+            <p id="resultat">En attente du test...</p>
+        </div>
+
+        <div class="card">
+            <h2>Domaines d'apprentissage</h2>
+
+            <p>1. Sécurité des réseaux</p>
+            <p>2. Sécurité des sites web</p>
+            <p>3. Tests de sécurité autorisés</p>
+        </div>
+
+        <footer>
+            Laboratoire de cybersécurité - 2026
+        </footer>
+
+    </div>
+
+    <script>
+
+        function afficherMessage() {
+
+            const resultat = document.getElementById("resultat");
+
+            resultat.textContent =
+                "Bravo ! JavaScript fonctionne correctement.";
+
+        }
+
+    </script>
+
+</body>
+</html>
+
+
